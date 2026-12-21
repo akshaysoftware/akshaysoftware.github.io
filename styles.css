@@ -377,7 +377,7 @@ article p + p {
   display: flex;
   flex-direction: column-reverse;
   gap: 4px;
-  margin: 0 0 12px;
+  margin: 0;
 }
 
 .oss-action {
@@ -419,18 +419,7 @@ details[open] > summary.oss-action::before {
   transform: rotate(45deg);
 }
 
-.oss-project-list {
-  display: grid;
-  gap: 6px;
-  padding: 0;
-  margin: 12px 0 0;
-  list-style: none;
-  overflow-wrap: anywhere;
-  font-size: 0.875rem;
-}
-
-.oss-tile dt,
-.oss-stats-note {
+.oss-tile dt {
   color: #555;
   font-size: 0.8rem;
 }
@@ -443,30 +432,67 @@ details[open] > summary.oss-action::before {
   line-height: 1.15;
 }
 
-.oss-stats-note {
-  margin: 8px 0 0;
+.oss-prs .oss-action {
+  color: #6638a2;
+  border-color: #d9cce9;
+  background: #f2edf7;
 }
 
-.oss-languages {
-  max-width: 590px;
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px 18px;
-  padding: 14px 0 0;
-  margin: 0;
-  border-top: 1px solid #ddd;
-  list-style: none;
-  color: #555;
-  font-size: 0.875rem;
+.oss-prs .oss-action:hover,
+.oss-prs[open] .oss-action {
+  background: #eae1f3;
 }
 
-.oss-languages li {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-}
-
-.oss-language-icon {
+.oss-merge-icon {
   flex: none;
-  fill: currentColor;
+}
+
+.oss-pr-table-wrap {
+  margin-top: 12px;
+}
+
+.oss-pr-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.85rem;
+  text-align: left;
+}
+
+.oss-pr-table th,
+.oss-pr-table td {
+  padding: 10px 8px;
+  border-bottom: 1px solid #ddd;
+  vertical-align: top;
+}
+
+.oss-pr-table thead {
+  color: #553783;
+  background: #f2edf7;
+}
+
+.oss-pr-table tbody th {
+  width: 58%;
+  font-weight: 500;
+  overflow-wrap: anywhere;
+}
+
+.oss-repo-name {
+  display: block;
+  margin-bottom: 2px;
+  color: #555;
+  font-size: 0.78rem;
+}
+
+.oss-issue-links {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 2px 8px;
+  color: #6638a2;
+}
+
+@media (max-width: 420px) {
+  .oss-pr-table th,
+  .oss-pr-table td {
+    padding-inline: 5px;
+  }
 }
