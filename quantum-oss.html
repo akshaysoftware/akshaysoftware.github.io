@@ -29,39 +29,53 @@
 
         <section aria-labelledby="oss-heading">
             <h2 id="oss-heading">Open Source Contributions</h2>
-            <!-- Add a -org:OWNER filter to both links for any new personal GitHub organisation. -->
+            <!-- Add a -org:OWNER filter to the PR search for any new personal GitHub organisation. -->
             <p class="section-description oss-intro">
-                I contribute to open-source compilers, quantum SDKs and developer tools in Rust, Python, C++ and Java.
+                I contribute to open-source compilers, quantum SDKs and developer tools.
                 My contributions span LLVM, Qiskit, Eclipse JDT, Cirq and Quantinuum's guppylang and tket2.
             </p>
-            <div class="oss-stats" aria-label="Public external contributions">
-                <dl class="oss-tiles">
+            <div class="oss-stats">
+                <div class="oss-tiles">
                     <div class="oss-tile">
-                        <dt>Merged PRs</dt>
-                        <dd id="oss-merged-count">8</dd>
+                        <dl class="oss-metric">
+                            <dt>Merged PRs</dt>
+                            <dd id="oss-merged-count">8</dd>
+                        </dl>
+                        <a class="oss-action" href="https://github.com/search?q=is%3Apr%20is%3Apublic%20author%3Aakshaysoftware%20-user%3Aakshaysoftware%20-org%3Aopensymplectic%20is%3Amerged&amp;type=pullrequests" id="oss-merged-link" target="_blank" rel="noopener">View PRs</a>
                     </div>
                     <div class="oss-tile">
-                        <dt>Projects</dt>
-                        <dd id="oss-repo-count">6</dd>
+                        <dl class="oss-metric">
+                            <dt>Projects</dt>
+                            <dd id="oss-repo-count">6</dd>
+                        </dl>
+                        <details>
+                            <summary class="oss-action">View Projects</summary>
+                            <ul id="oss-project-list" class="oss-project-list">
+                                <li><a href="https://github.com/munich-quantum-toolkit/core" target="_blank" rel="noopener">munich-quantum-toolkit/core</a></li>
+                                <li><a href="https://github.com/Qiskit/qiskit" target="_blank" rel="noopener">Qiskit/qiskit</a></li>
+                                <li><a href="https://github.com/Quantinuum/guppylang" target="_blank" rel="noopener">Quantinuum/guppylang</a></li>
+                                <li><a href="https://github.com/Quantinuum/tket2" target="_blank" rel="noopener">Quantinuum/tket2</a></li>
+                                <li><a href="https://github.com/quantumlib/Cirq" target="_blank" rel="noopener">quantumlib/Cirq</a></li>
+                                <li><a href="https://github.com/zxcalc/pyzx" target="_blank" rel="noopener">zxcalc/pyzx</a></li>
+                            </ul>
+                        </details>
                     </div>
-                </dl>
+                </div>
                 <p id="oss-stats-snapshot" class="oss-stats-note">
                     Public external contributions · <time datetime="2026-12-21">21 Dec 2026 snapshot</time>
                 </p>
+                <p id="oss-stats-live" class="oss-stats-note" hidden>Public external contributions · Projects counted by merged PRs</p>
             </div>
 
-            <h2 id="oss-heading">Languages</h2>
-            <p class="oss-languages" aria-label="Contribution languages">
-                <span>Rust</span>
-                <span>Python</span>
-                <span>C++</span>
-                <span>Java</span>
-            </p>
-
-            <nav class="section-buttons" aria-label="GitHub contribution searches">
-                <a href="https://github.com/search?q=is%3Apr%20is%3Apublic%20author%3Aakshaysoftware%20-user%3Aakshaysoftware%20-org%3Aopensymplectic%20is%3Amerged&amp;type=pullrequests" id="oss-merged-link" target="_blank" rel="noopener">View my merged PRs</a>
-                <a href="https://github.com/search?q=is%3Apr%20is%3Apublic%20author%3Aakshaysoftware%20-user%3Aakshaysoftware%20-org%3Aopensymplectic%20is%3Aopen%20draft%3Afalse&amp;type=pullrequests" target="_blank" rel="noopener">View my in progress PRs</a>
-            </nav>
+            <div class="oss-languages">
+                <h2 id="oss-languages-heading">Languages</h2>
+                <ul aria-labelledby="oss-languages-heading">
+                    <li>Rust</li>
+                    <li>Python</li>
+                    <li>C++</li>
+                    <li>Java</li>
+                </ul>
+            </div>
         </section>
     </main>
 </body>
