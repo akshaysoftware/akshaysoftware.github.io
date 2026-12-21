@@ -101,8 +101,7 @@ nav {
   gap: 12px;
 }
 
-.section-buttons a,
-.oss-action {
+.section-buttons a {
   display: flex;
   align-items: center;
   justify-content: center;
@@ -114,8 +113,7 @@ nav {
   text-decoration: none;
 }
 
-.section-buttons a:hover,
-.oss-action:hover {
+.section-buttons a:hover {
   background: #cbd1de;
 }
 
@@ -384,12 +382,41 @@ article p + p {
 
 .oss-action {
   display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 32px;
+  padding: 3px 9px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 0.8rem;
+  text-decoration: none;
   cursor: pointer;
-  font-size: 0.875rem;
+}
+
+.oss-action:hover {
+  background: #eaeaea;
+  border-color: #bbb;
+}
+
+summary.oss-action {
+  list-style: none;
 }
 
 summary.oss-action::-webkit-details-marker {
   display: none;
+}
+
+summary.oss-action::before {
+  content: "";
+  width: 5px;
+  height: 5px;
+  border-right: 1px solid currentColor;
+  border-bottom: 1px solid currentColor;
+  transform: rotate(-45deg);
+}
+
+details[open] > summary.oss-action::before {
+  transform: rotate(45deg);
 }
 
 .oss-project-list {
