@@ -28,15 +28,191 @@
 
         <section aria-labelledby="oss-heading">
             <h2 id="oss-heading">Open Source Contributions</h2>
-            <!-- Add a -org:OWNER filter to both links for any new personal GitHub organisation. -->
             <p class="section-description oss-intro">
-                I contribute to open-source compilers, quantum SDKs and developer tools in Rust, Python, C++ and Java.
-                My contributions span LLVM, Qiskit, Eclipse JDT, Cirq and Quantinuum's guppylang and tket2. 
+                I contribute to open-source compilers, quantum SDKs and developer tools.
+                My contributions span LLVM, Qiskit, Eclipse JDT, Cirq and Quantinuum's guppylang and tket2.
+                I write code most often in Rust, Python, C++ and Java.
             </p>
-            <nav class="section-buttons" aria-label="GitHub contribution searches">
-                <a href="https://github.com/search?q=is%3Apr%20is%3Apublic%20author%3Aakshaysoftware%20-user%3Aakshaysoftware%20-org%3Aopensymplectic%20is%3Amerged&amp;type=pullrequests" target="_blank" rel="noopener">View my merged PRs</a>
-                <a href="https://github.com/search?q=is%3Apr%20is%3Apublic%20author%3Aakshaysoftware%20-user%3Aakshaysoftware%20-org%3Aopensymplectic%20is%3Aopen%20draft%3Afalse&amp;type=pullrequests" target="_blank" rel="noopener">View my in progress PRs</a>
-            </nav>
+            <div class="oss-stats">
+                <div class="oss-tiles">
+                    <div class="oss-tile">
+                        <dl class="oss-metric">
+                            <dt>Merged PRs</dt>
+                            <dd>8</dd>
+                        </dl>
+                    </div>
+                    <div class="oss-tile">
+                        <dl class="oss-metric">
+                            <dt>Projects</dt>
+                            <dd>6</dd>
+                        </dl>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Add new merged external PRs at the top and update both counts above. -->
+            <details class="oss-prs">
+                <summary class="oss-action">
+                    <svg class="oss-merge-icon" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true" focusable="false">
+                        <circle cx="4" cy="3" r="1.5"/><circle cx="4" cy="13" r="1.5"/><circle cx="12" cy="8" r="1.5"/>
+                        <path d="M4 4.5v7M4 5c1.5 2 3 3 6.5 3"/>
+                    </svg>
+                    View my merged PRs
+                </summary>
+                <div class="oss-pr-table-wrap">
+                    <table class="oss-pr-table" aria-label="Merged external pull requests">
+                        <thead>
+                            <tr>
+                                <th scope="col">Pull request</th>
+                                <th scope="col">Merged</th>
+                                <th scope="col">Related issues</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <th scope="row">
+                                    <span class="oss-repo-name">Qiskit/qiskit</span>
+                                    <a href="https://github.com/Qiskit/qiskit/pull/17737" target="_blank" rel="noopener">Add <code>QubitSparsePauliList.anticommuting_subset</code> <span class="pr-number">#17737</span></a>
+                                </th>
+                                <td><time datetime="2026-12-15">15 Dec 2026</time></td>
+                                <td><span class="oss-issue-links"><a href="https://github.com/Qiskit/qiskit/issues/15882" target="_blank" rel="noopener" aria-label="Qiskit/qiskit issue 15882">#15882</a></span></td>
+                            </tr>
+                            <tr>
+                                <th scope="row">
+                                    <span class="oss-repo-name">Quantinuum/guppylang</span>
+                                    <a href="https://github.com/Quantinuum/guppylang/pull/2447" target="_blank" rel="noopener">Support combined callable modifier bounds <span class="pr-number">#2447</span></a>
+                                </th>
+                                <td><time datetime="2026-11-05">5 Nov 2026</time></td>
+                                <td><span class="oss-issue-links"><a href="https://github.com/Quantinuum/guppylang/issues/2244" target="_blank" rel="noopener" aria-label="Quantinuum/guppylang issue 2244">#2244</a> <a href="https://github.com/Quantinuum/guppylang/issues/2460" target="_blank" rel="noopener" aria-label="Quantinuum/guppylang issue 2460">#2460</a></span></td>
+                            </tr>
+                            <tr>
+                                <th scope="row">
+                                    <span class="oss-repo-name">quantumlib/Cirq</span>
+                                    <a href="https://github.com/quantumlib/Cirq/pull/8376" target="_blank" rel="noopener">Fix classically controlled multiline QASM output <span class="pr-number">#8376</span></a>
+                                </th>
+                                <td><time datetime="2026-10-07">7 Oct 2026</time></td>
+                                <td><span class="oss-issue-links"><a href="https://github.com/quantumlib/Cirq/issues/8329" target="_blank" rel="noopener" aria-label="quantumlib/Cirq issue 8329">#8329</a></span></td>
+                            </tr>
+                            <tr>
+                                <th scope="row">
+                                    <span class="oss-repo-name">Quantinuum/guppylang</span>
+                                    <a href="https://github.com/Quantinuum/guppylang/pull/2393" target="_blank" rel="noopener">Resolve instance methods from generic protocol bounds <span class="pr-number">#2393</span></a>
+                                </th>
+                                <td><time datetime="2026-10-07">7 Oct 2026</time></td>
+                                <td><span class="oss-issue-links"><a href="https://github.com/Quantinuum/guppylang/issues/2321" target="_blank" rel="noopener" aria-label="Quantinuum/guppylang issue 2321">#2321</a></span></td>
+                            </tr>
+                            <tr>
+                                <th scope="row">
+                                    <span class="oss-repo-name">zxcalc/pyzx</span>
+                                    <a href="https://github.com/zxcalc/pyzx/pull/532" target="_blank" rel="noopener">Reject conditional gates in <code>Circuit.from_graph()</code> <span class="pr-number">#532</span></a>
+                                </th>
+                                <td><time datetime="2026-10-06">6 Oct 2026</time></td>
+                                <td><span class="oss-issue-links"><a href="https://github.com/zxcalc/pyzx/issues/521" target="_blank" rel="noopener" aria-label="zxcalc/pyzx issue 521">#521</a></span></td>
+                            </tr>
+                            <tr>
+                                <th scope="row">
+                                    <span class="oss-repo-name">munich-quantum-toolkit/core</span>
+                                    <a href="https://github.com/munich-quantum-toolkit/core/pull/2668" target="_blank" rel="noopener">Contain QDMI allocation failures <span class="pr-number">#2668</span></a>
+                                </th>
+                                <td><time datetime="2026-10-03">3 Oct 2026</time></td>
+                                <td><span class="oss-issue-links"><a href="https://github.com/munich-quantum-toolkit/core/issues/2271" target="_blank" rel="noopener" aria-label="munich-quantum-toolkit/core issue 2271">#2271</a></span></td>
+                            </tr>
+                            <tr>
+                                <th scope="row">
+                                    <span class="oss-repo-name">Quantinuum/guppylang</span>
+                                    <a href="https://github.com/Quantinuum/guppylang/pull/2342" target="_blank" rel="noopener">Clear stale inout flags on copyable generic captures <span class="pr-number">#2342</span></a>
+                                </th>
+                                <td><time datetime="2026-09-23">23 Sep 2026</time></td>
+                                <td><span class="oss-issue-links"><a href="https://github.com/Quantinuum/guppylang/issues/2248" target="_blank" rel="noopener" aria-label="Quantinuum/guppylang issue 2248">#2248</a></span></td>
+                            </tr>
+                            <tr>
+                                <th scope="row">
+                                    <span class="oss-repo-name">Quantinuum/tket2</span>
+                                    <a href="https://github.com/Quantinuum/tket2/pull/2021" target="_blank" rel="noopener">Parse pi as a constant <span class="pr-number">#2021</span></a>
+                                </th>
+                                <td><time datetime="2026-09-22">22 Sep 2026</time></td>
+                                <td><span class="oss-issue-links"><a href="https://github.com/Quantinuum/tket2/issues/1900" target="_blank" rel="noopener" aria-label="Quantinuum/tket2 issue 1900">#1900</a></span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </details>
+
+            <!-- Keep this list to public external PRs that are open and not drafts. -->
+            <details class="oss-prs oss-prs--open">
+                <summary class="oss-action">
+                    <!-- Git pull request icon from GitHub Octicons (https://github.com/primer/octicons).
+MIT License
+                    
+                    Copyright (c) 2026 GitHub Inc.
+                    
+                    Permission is hereby granted, free of charge, to any person obtaining a copy
+                    of this software and associated documentation files (the "Software"), to deal
+                    in the Software without restriction, including without limitation the rights
+                    to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+                    copies of the Software, and to permit persons to whom the Software is
+                    furnished to do so, subject to the following conditions:
+                    
+                    The above copyright notice and this permission notice shall be included in all
+                    copies or substantial portions of the Software.
+                    
+                    THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+                    IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+                    FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+                    AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+                    LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+                    OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+                    SOFTWARE.
+                    -->
+                    <svg class="oss-merge-icon" fill="currentColor" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16"><path d="M1.5 3.25a2.25 2.25 0 1 1 3 2.122v5.256a2.251 2.251 0 1 1-1.5 0V5.372A2.25 2.25 0 0 1 1.5 3.25Zm5.677-.177L9.573.677A.25.25 0 0 1 10 .854V2.5h1A2.5 2.5 0 0 1 13.5 5v5.628a2.251 2.251 0 1 1-1.5 0V5a1 1 0 0 0-1-1h-1v1.646a.25.25 0 0 1-.427.177L7.177 3.427a.25.25 0 0 1 0-.354ZM3.75 2.5a.75.75 0 1 0 0 1.5.75.75 0 0 0 0-1.5Zm0 9.5a.75.75 0 1 0 0 1.5.75.75 0 0 0 0-1.5Zm8.25.75a.75.75 0 1 0 1.5 0 .75.75 0 0 0-1.5 0Z"/></svg>
+                    View my open PRs
+                </summary>
+                <div class="oss-pr-table-wrap">
+                    <table class="oss-pr-table" aria-label="Open external pull requests">
+                        <thead>
+                            <tr>
+                                <th scope="col">Pull request</th>
+                                <th scope="col">Opened</th>
+                                <th scope="col">Related issues</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <th scope="row">
+                                    <span class="oss-repo-name">llvm/llvm-project</span>
+                                    <a href="https://github.com/llvm/llvm-project/pull/252546" target="_blank" rel="noopener">Add a Clang regression test for throwing an incomplete type in <code>decltype</code> <span class="pr-number">#252546</span></a>
+                                </th>
+                                <td><time datetime="2026-12-15">15 Dec 2026</time></td>
+                                <td><span class="oss-issue-links"><a href="https://github.com/llvm/llvm-project/issues/63497" target="_blank" rel="noopener" aria-label="llvm/llvm-project issue 63497">#63497</a></span></td>
+                            </tr>
+                            <tr>
+                                <th scope="row">
+                                    <span class="oss-repo-name">qBraid/qbraid-qir</span>
+                                    <a href="https://github.com/qBraid/qbraid-qir/pull/308" target="_blank" rel="noopener">Treat QASM 3 delay instructions as no-ops <span class="pr-number">#308</span></a>
+                                </th>
+                                <td><time datetime="2026-10-06">6 Oct 2026</time></td>
+                                <td><span class="oss-issue-links"><a href="https://github.com/qBraid/qbraid-qir/issues/304" target="_blank" rel="noopener" aria-label="qBraid/qbraid-qir issue 304">#304</a></span></td>
+                            </tr>
+                            <tr>
+                                <th scope="row">
+                                    <span class="oss-repo-name">Qiskit/qiskit</span>
+                                    <a href="https://github.com/Qiskit/qiskit/pull/17150" target="_blank" rel="noopener">Fix SabreLayout with idle qubits on disconnected targets <span class="pr-number">#17150</span></a>
+                                </th>
+                                <td><time datetime="2026-10-06">6 Oct 2026</time></td>
+                                <td><span class="oss-issue-links"><a href="https://github.com/Qiskit/qiskit/issues/15841" target="_blank" rel="noopener" aria-label="Qiskit/qiskit issue 15841">#15841</a></span></td>
+                            </tr>
+                            <tr>
+                                <th scope="row">
+                                    <span class="oss-repo-name">Qiskit/qiskit</span>
+                                    <a href="https://github.com/Qiskit/qiskit/pull/16964" target="_blank" rel="noopener">Fix UnrollForLoops with break and continue in switch cases <span class="pr-number">#16964</span></a>
+                                </th>
+                                <td><time datetime="2026-09-08">8 Sep 2026</time></td>
+                                <td><span class="oss-issue-links"><a href="https://github.com/Qiskit/qiskit/issues/16863" target="_blank" rel="noopener" aria-label="Qiskit/qiskit issue 16863">#16863</a></span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </details>
         </section>
     </main>
 </body>
