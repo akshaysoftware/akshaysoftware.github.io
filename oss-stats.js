@@ -4,7 +4,7 @@ async function refreshContributionStats() {
     endpoint.searchParams.set('q', query);
     endpoint.searchParams.set('per_page', '100');
 
-    const repositories = new Set();
+    const repositories = new Map();
     const items = new Set();
     let total;
 
@@ -19,12 +19,24 @@ async function refreshContributionStats() {
         if (!Number.isInteger(total) || total < 0 || total > 1000 || result.total_count !== total) return;
 
         for (const item of result.items) {
-            if (!item.repository_url || !item.html_url) return;
-            repositories.add(item.repository_url);
+            const name = item.repository_url?.match(/^https:\/\/api\.github\.com\/repos\/([\w.-]+\/[\w.-]+)$/)?.[1];
+            if (!name || !item.html_url) return;
+            repositories.set(name.toLowerCase(), name);
             items.add(item.html_url);
         }
 
         if (items.size === total) {
+            const projects = [...repositories.values()].sort((a, b) => a.localeCompare(b)).map(name => {
+                const li = document.createElement('li');
+                const link = document.createElement('a');
+                link.href = 'https://github.com/' + name;
+                link.target = '_blank';
+                link.rel = 'noopener';
+                link.textContent = name;
+                li.append(link);
+                return li;
+            });
+            document.getElementById('oss-project-list').replaceChildren(...projects);
             document.getElementById('oss-merged-count').textContent = String(total);
             document.getElementById('oss-repo-count').textContent = String(repositories.size);
             document.getElementById('oss-stats-snapshot').hidden = true;
