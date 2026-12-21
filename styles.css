@@ -352,3 +352,58 @@ article p + p {
     transform: scale(1.06);
   }
 }
+
+.oss-stats {
+  max-width: 590px;
+  margin-bottom: 20px;
+}
+
+.oss-tiles {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 150px), 1fr));
+  gap: 12px;
+  margin: 0;
+}
+
+.oss-tile {
+  display: flex;
+  flex-direction: column-reverse;
+  justify-content: flex-end;
+  gap: 4px;
+  padding: 14px 16px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+.oss-tile dt,
+.oss-stats-note {
+  color: #555;
+  font-size: 0.8rem;
+}
+
+.oss-tile dd {
+  margin: 0;
+  font-size: 1.625rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.15;
+}
+
+.oss-stats-note {
+  margin: 8px 0 0;
+}
+
+.oss-languages {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+
+.oss-languages span {
+  padding: 3px 10px;
+  border: 1px solid #ddd;
+  border-radius: 999px;
+  color: #555;
+  font-size: 0.8rem;
+}
