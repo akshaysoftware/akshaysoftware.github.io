@@ -496,3 +496,27 @@ details[open] > summary.oss-action::before {
     padding-inline: 5px;
   }
 }
+
+.oss-prs + .oss-prs {
+  margin-top: 10px;
+}
+
+.oss-prs--open .oss-action {
+  color: #236736;
+  border-color: #c8decf;
+  background: #edf5ee;
+}
+
+.oss-prs--open .oss-action:hover,
+.oss-prs--open[open] .oss-action {
+  background: #e0eee3;
+}
+
+.oss-prs--open .oss-pr-table thead {
+  color: #236736;
+  background: #edf5ee;
+}
+
+.oss-prs--open .oss-issue-links {
+  color: #236736;
+}
