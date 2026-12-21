@@ -7,7 +7,6 @@
     <title>Open Source — Akshay Pal</title>
     <meta name="description" content="Open-source contributions by Akshay Pal to compilers, quantum SDKs and developer tools.">
     <link rel="stylesheet" href="styles.css">
-    <script src="oss-stats.js" defer></script>
 </head>
 
 <body>
@@ -29,9 +28,8 @@
 
         <section aria-labelledby="oss-heading">
             <h2 id="oss-heading">Open Source Contributions</h2>
-            <!-- Add a -org:OWNER filter to the PR search for any new personal GitHub organisation. -->
             <p class="section-description oss-intro">
-                I contribute to open-source compilers, quantum SDKs and developer tools. 
+                I contribute to open-source compilers, quantum SDKs and developer tools.
                 My contributions span LLVM, Qiskit, Eclipse JDT, Cirq and Quantinuum's guppylang and tket2.
                 I write code most often in Rust, Python, C++ and Java.
             </p>
@@ -40,29 +38,105 @@
                     <div class="oss-tile">
                         <dl class="oss-metric">
                             <dt>Merged PRs</dt>
-                            <dd id="oss-merged-count">8</dd>
+                            <dd>8</dd>
                         </dl>
-                        <a class="oss-action" href="https://github.com/search?q=is%3Apr%20is%3Apublic%20author%3Aakshaysoftware%20-user%3Aakshaysoftware%20-org%3Aopensymplectic%20is%3Amerged&amp;type=pullrequests" id="oss-merged-link" target="_blank" rel="noopener">View PRs</a>
                     </div>
                     <div class="oss-tile">
                         <dl class="oss-metric">
                             <dt>Projects</dt>
-                            <dd id="oss-repo-count">6</dd>
+                            <dd>6</dd>
                         </dl>
-                        <details>
-                            <summary class="oss-action">View Projects</summary>
-                            <ul id="oss-project-list" class="oss-project-list">
-                                <li><a href="https://github.com/munich-quantum-toolkit/core" target="_blank" rel="noopener">munich-quantum-toolkit/core</a></li>
-                                <li><a href="https://github.com/Qiskit/qiskit" target="_blank" rel="noopener">Qiskit/qiskit</a></li>
-                                <li><a href="https://github.com/Quantinuum/guppylang" target="_blank" rel="noopener">Quantinuum/guppylang</a></li>
-                                <li><a href="https://github.com/Quantinuum/tket2" target="_blank" rel="noopener">Quantinuum/tket2</a></li>
-                                <li><a href="https://github.com/quantumlib/Cirq" target="_blank" rel="noopener">quantumlib/Cirq</a></li>
-                                <li><a href="https://github.com/zxcalc/pyzx" target="_blank" rel="noopener">zxcalc/pyzx</a></li>
-                            </ul>
-                        </details>
                     </div>
                 </div>
             </div>
+
+            <!-- Add new merged external PRs at the top and update both counts above. -->
+            <details class="oss-prs">
+                <summary class="oss-action">
+                    <svg class="oss-merge-icon" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true" focusable="false">
+                        <circle cx="4" cy="3" r="1.5"/><circle cx="4" cy="13" r="1.5"/><circle cx="12" cy="8" r="1.5"/>
+                        <path d="M4 4.5v7M4 5c1.5 2 3 3 6.5 3"/>
+                    </svg>
+                    View my merged PRs
+                </summary>
+                <div class="oss-pr-table-wrap">
+                    <table class="oss-pr-table" aria-label="Merged external pull requests">
+                        <thead>
+                            <tr>
+                                <th scope="col">Pull request</th>
+                                <th scope="col">Merged</th>
+                                <th scope="col">Related issues</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <th scope="row">
+                                    <span class="oss-repo-name">Qiskit/qiskit</span>
+                                    <a href="https://github.com/Qiskit/qiskit/pull/17737" target="_blank" rel="noopener">Add <code>QubitSparsePauliList.anticommuting_subset</code> <span class="pr-number">#17737</span></a>
+                                </th>
+                                <td><time datetime="2026-12-15">15 Dec 2026</time></td>
+                                <td><span class="oss-issue-links"><a href="https://github.com/Qiskit/qiskit/issues/15882" target="_blank" rel="noopener" aria-label="Qiskit/qiskit issue 15882">#15882</a></span></td>
+                            </tr>
+                            <tr>
+                                <th scope="row">
+                                    <span class="oss-repo-name">Quantinuum/guppylang</span>
+                                    <a href="https://github.com/Quantinuum/guppylang/pull/2447" target="_blank" rel="noopener">Support combined callable modifier bounds <span class="pr-number">#2447</span></a>
+                                </th>
+                                <td><time datetime="2026-11-05">5 Nov 2026</time></td>
+                                <td><span class="oss-issue-links"><a href="https://github.com/Quantinuum/guppylang/issues/2244" target="_blank" rel="noopener" aria-label="Quantinuum/guppylang issue 2244">#2244</a> <a href="https://github.com/Quantinuum/guppylang/issues/2460" target="_blank" rel="noopener" aria-label="Quantinuum/guppylang issue 2460">#2460</a></span></td>
+                            </tr>
+                            <tr>
+                                <th scope="row">
+                                    <span class="oss-repo-name">quantumlib/Cirq</span>
+                                    <a href="https://github.com/quantumlib/Cirq/pull/8376" target="_blank" rel="noopener">Fix classically controlled multiline QASM output <span class="pr-number">#8376</span></a>
+                                </th>
+                                <td><time datetime="2026-10-07">7 Oct 2026</time></td>
+                                <td><span class="oss-issue-links"><a href="https://github.com/quantumlib/Cirq/issues/8329" target="_blank" rel="noopener" aria-label="quantumlib/Cirq issue 8329">#8329</a></span></td>
+                            </tr>
+                            <tr>
+                                <th scope="row">
+                                    <span class="oss-repo-name">Quantinuum/guppylang</span>
+                                    <a href="https://github.com/Quantinuum/guppylang/pull/2393" target="_blank" rel="noopener">Resolve instance methods from generic protocol bounds <span class="pr-number">#2393</span></a>
+                                </th>
+                                <td><time datetime="2026-10-07">7 Oct 2026</time></td>
+                                <td><span class="oss-issue-links"><a href="https://github.com/Quantinuum/guppylang/issues/2321" target="_blank" rel="noopener" aria-label="Quantinuum/guppylang issue 2321">#2321</a></span></td>
+                            </tr>
+                            <tr>
+                                <th scope="row">
+                                    <span class="oss-repo-name">zxcalc/pyzx</span>
+                                    <a href="https://github.com/zxcalc/pyzx/pull/532" target="_blank" rel="noopener">Reject conditional gates in <code>Circuit.from_graph()</code> <span class="pr-number">#532</span></a>
+                                </th>
+                                <td><time datetime="2026-10-06">6 Oct 2026</time></td>
+                                <td><span class="oss-issue-links"><a href="https://github.com/zxcalc/pyzx/issues/521" target="_blank" rel="noopener" aria-label="zxcalc/pyzx issue 521">#521</a></span></td>
+                            </tr>
+                            <tr>
+                                <th scope="row">
+                                    <span class="oss-repo-name">munich-quantum-toolkit/core</span>
+                                    <a href="https://github.com/munich-quantum-toolkit/core/pull/2668" target="_blank" rel="noopener">Contain QDMI allocation failures <span class="pr-number">#2668</span></a>
+                                </th>
+                                <td><time datetime="2026-10-03">3 Oct 2026</time></td>
+                                <td><span class="oss-issue-links"><a href="https://github.com/munich-quantum-toolkit/core/issues/2271" target="_blank" rel="noopener" aria-label="munich-quantum-toolkit/core issue 2271">#2271</a></span></td>
+                            </tr>
+                            <tr>
+                                <th scope="row">
+                                    <span class="oss-repo-name">Quantinuum/guppylang</span>
+                                    <a href="https://github.com/Quantinuum/guppylang/pull/2342" target="_blank" rel="noopener">Clear stale inout flags on copyable generic captures <span class="pr-number">#2342</span></a>
+                                </th>
+                                <td><time datetime="2026-09-23">23 Sep 2026</time></td>
+                                <td><span class="oss-issue-links"><a href="https://github.com/Quantinuum/guppylang/issues/2248" target="_blank" rel="noopener" aria-label="Quantinuum/guppylang issue 2248">#2248</a></span></td>
+                            </tr>
+                            <tr>
+                                <th scope="row">
+                                    <span class="oss-repo-name">Quantinuum/tket2</span>
+                                    <a href="https://github.com/Quantinuum/tket2/pull/2021" target="_blank" rel="noopener">Parse pi as a constant <span class="pr-number">#2021</span></a>
+                                </th>
+                                <td><time datetime="2026-09-22">22 Sep 2026</time></td>
+                                <td><span class="oss-issue-links"><a href="https://github.com/Quantinuum/tket2/issues/1900" target="_blank" rel="noopener" aria-label="Quantinuum/tket2 issue 1900">#1900</a></span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </details>
         </section>
     </main>
 </body>
