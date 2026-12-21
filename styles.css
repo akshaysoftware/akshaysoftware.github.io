@@ -451,23 +451,22 @@ details[open] > summary.oss-action::before {
   max-width: 590px;
   display: flex;
   flex-wrap: wrap;
-  align-items: baseline;
-  gap: 8px 16px;
-  padding-top: 14px;
+  gap: 8px 18px;
+  padding: 14px 0 0;
+  margin: 0;
   border-top: 1px solid #ddd;
-}
-
-.oss-languages h2 {
-  margin: 0;
-  color: #555;
-}
-
-.oss-languages ul {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 4px 14px;
-  padding: 0;
-  margin: 0;
   list-style: none;
+  color: #555;
   font-size: 0.875rem;
+}
+
+.oss-languages li {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.oss-language-icon {
+  flex: none;
+  fill: currentColor;
 }
