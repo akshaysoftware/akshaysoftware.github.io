@@ -3,7 +3,6 @@ const legacySections = {
   "#education-heading": "education.html#education-heading",
   "#certifications-heading": "education.html#certifications-heading",
   "#oss-heading": "quantum-oss.html#oss-heading",
-  "#substack-heading": "publications.html#substack-heading",
 };
 
 function redirectLegacySection() {
